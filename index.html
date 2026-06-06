@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>小商户账单体检 Demo</title>
+  <style>
+    :root{--bg:#0f172a;--card:#111827;--muted:#94a3b8;--text:#f8fafc;--brand:#38bdf8;--ok:#34d399;--warn:#fbbf24;--line:#243244}*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans SC",Arial,sans-serif;background:linear-gradient(135deg,#0f172a,#111827 55%,#082f49);color:var(--text)}.wrap{max-width:1080px;margin:auto;padding:38px 20px 56px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center}.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid #1e3a8a;background:#0b2447;color:#bae6fd;border-radius:999px;padding:8px 12px;font-size:14px}.h1{font-size:48px;line-height:1.05;margin:18px 0 14px;letter-spacing:-.04em}.sub{font-size:20px;color:#cbd5e1;line-height:1.6}.cta{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}.btn{border:0;border-radius:14px;padding:14px 18px;font-weight:700;font-size:16px}.primary{background:var(--brand);color:#082f49}.ghost{background:#172033;color:#e2e8f0;border:1px solid #334155}.panel{background:rgba(15,23,42,.72);border:1px solid #334155;border-radius:24px;padding:22px;box-shadow:0 24px 80px rgba(0,0,0,.28)}.metric{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:14px 0}.metric:last-child{border:0}.big{font-size:34px;color:var(--ok);font-weight:800}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.card{background:rgba(17,24,39,.75);border:1px solid #334155;border-radius:18px;padding:20px}.card h3{margin:0 0 10px;font-size:19px}.card p,.card li{color:#cbd5e1;line-height:1.55}.section{margin-top:42px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-left:3px solid var(--brand);padding:14px;background:rgba(8,47,73,.38);border-radius:12px}.price{font-size:30px;font-weight:800}.small{color:var(--muted);font-size:14px}.footer{margin-top:42px;color:#94a3b8;border-top:1px solid #334155;padding-top:18px}@media(max-width:860px){.hero,.grid,.steps{grid-template-columns:1fr}.h1{font-size:36px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="badge">⚡ Demo · Small Business Bill Audit</div>
+        <h1 class="h1">帮小商户找出每月被账单偷偷吃掉的钱</h1>
+        <p class="sub">上传一张电费单、POS 费率表或保险续费单，我们做一次快速体检：找出可省项目、合同坑位和下一步行动。</p>
+        <div class="cta">
+          <button class="btn primary">预约免费账单体检</button>
+          <button class="btn ghost">查看样例报告</button>
+        </div>
+        <p class="small">适合咖啡店、美发店、便利店、餐车、小诊所、工作室。</p>
+      </div>
+      <div class="panel">
+        <div class="small">样例结果</div>
+        <div class="metric"><span>电费计划优化</span><b>$78/月</b></div>
+        <div class="metric"><span>POS merchant fee</span><b>$42/月</b></div>
+        <div class="metric"><span>重复软件订阅</span><b>$29/月</b></div>
+        <div class="metric"><span>保险续费议价空间</span><b>$51/月</b></div>
+        <p class="big">预计可省 $200/月</p>
+        <p class="small">* Demo 数字为示例，实际以账单分析为准。</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><h3>1. 上传账单</h3><p>电费、保险、POS、网络、软件订阅，拍照也可以。</p></div>
+      <div class="card"><h3>2. 快速体检</h3><p>人工审核 + AI 辅助，标出高价、重复、过期、可谈判项目。</p></div>
+      <div class="card"><h3>3. 给行动清单</h3><p>告诉老板该换哪家、怎么谈、预计能省多少。</p></div>
+    </section>
+
+    <section class="section panel">
+      <h2>我们先检查这些成本项</h2>
+      <div class="steps">
+        <div class="step">电费计划与用量</div>
+        <div class="step">保险续费价格</div>
+        <div class="step">POS / merchant fee</div>
+        <div class="step">软件订阅</div>
+      </div>
+    </section>
+
+    <section class="section grid">
+      <div class="card"><h3>一次性体检</h3><p class="price">$149–399</p><p>适合先做一次成本扫描。</p></div>
+      <div class="card"><h3>按节省抽成</h3><p class="price">20–30%</p><p>适合老板不想先付固定费用。</p></div>
+      <div class="card"><h3>季度复查</h3><p class="price">订阅制</p><p>每季复查账单和续约风险。</p></div>
+    </section>
+
+    <footer class="footer">MVP demo：先用表格 + 电话 + PDF 报告验证，不先做复杂平台。</footer>
+  </main>
+</body>
+</html>
